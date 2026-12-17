@@ -1,10 +1,4 @@
-Git Notes
-Basic Commands
-git status - check state
-git add - stage changes
-git commit - save snapshot
-git push - send to GitHub
-git pull - get from GitHub
-git branch - list/create branches
-git checkout - switch branches
-git merge - combine branches
+Branching Practice
+Created branch: feature/branching-practice
+Branches let you work without breaking main
+main should always stay stable
