@@ -50,3 +50,5 @@ git push showing main -> main
 GitHub PR merged page
 Commands I Used In This Project
 git clone, git config, git add, git commit, git push, git pull, git fetch, git branch, git checkout, git merge, git log, git status, git remote -v, git branch -d
+## Evidence
+This update adds detailed explanations for branching, remote sync, and PR workflow as requested in feedback.
